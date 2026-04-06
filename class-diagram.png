@@ -1,0 +1,9 @@
+Payment (interface)
+   |
+OnlinePayment (abstract class)
+   |
+-------------------------
+|                       |
+CreditCardPayment   UPIPayment
+        |
+Refundable (interface)
